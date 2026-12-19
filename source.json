@@ -7,17 +7,5 @@
   "tintColor": "#5790a9",
   "featuredApps": [],
   "apps": [],
-  "news": [
-    {
-      "title": "welcome!",
-      "identifier": "news_x22w4vpb3y",
-      "caption": "welcome to my source",
-      "date": "2026-12-19T14:18",
-      "tintColor": "#5790a9",
-      "imageURL": "",
-      "notify": true,
-      "url": "",
-      "appID": null
-    }
-  ]
+  "news": []
 }
