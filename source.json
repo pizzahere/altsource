@@ -1,0 +1,24 @@
+{
+  "name": "pizzahere’s stuff",
+  "subtitle": "source for my apps and such",
+  "description": "should work on altstore and sidestore i hope. i’ll put my games and apps here eventually.",
+  "iconURL": "https://i.imgur.com/pqIZoZo.jpeg",
+  "website": "https://pizzahere.github.io",
+  "patreonURL": "",
+  "tintColor": "#5790a9",
+  "featuredApps": [],
+  "apps": [],
+  "news": [
+    {
+      "title": "welcome!",
+      "identifier": "news_x22w4vpb3y",
+      "caption": "welcome to my source",
+      "date": "2026-12-19T14:18",
+      "tintColor": "#5790a9",
+      "imageURL": "",
+      "notify": true,
+      "url": "",
+      "appID": null
+    }
+  ]
+}
